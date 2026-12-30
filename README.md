@@ -27,7 +27,7 @@ I'm a software engineer and I'm focused on mobile and desktop apps development. 
 
 #### 👷🏽‍♀️ Total contributions
 
-<img height="180em" src="https://github-readme-streak-stats-lemon-three.vercel.app?user=belinda-g-freitas&border_radius=15&date_format=j%20M%5B%20Y%5D&fire=1773EB&ring=EBBB0B&currStreakLabel=1773EB&theme=chartreuse-dark" alt="GitHub Streak" />
+<a href="https://git.io/streak-stats"><img height="180em" src="https://github-readme-streak-stats-lemon-three.vercel.app?user=belinda-g-freitas&border_radius=15&date_format=j%20M%5B%20Y%5D&fire=1773EB&ring=EBBB0B&currStreakLabel=1773EB&theme=chartreuse-dark" alt="GitHub Streak" /></a>
 
 <!-- #### Public contibutions in the last 365 days -->
 
